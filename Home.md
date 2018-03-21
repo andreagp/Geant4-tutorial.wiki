@@ -10,4 +10,4 @@ Do not forget to setup up Geant4 environment:
 http://geant4.web.cern.ch/geant4/UserDocumentation/UsersGuides/InstallationGuide/html/postinstall.html
 
 A quick check is to print the environment path in a terminal using:
-`echo $G4ENSDFSTATEDATA`
+`echo $G4ENSDFSTATEDATA`, you should be able to see the relative path of that folder and with `ls $G4ENSDFSTATEDATA` you should be able to see a list of what's inside that folder, such as a README file, etc... if the output is empty, **the environment is not configured correctly.**
