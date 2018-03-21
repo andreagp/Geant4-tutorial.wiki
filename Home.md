@@ -18,7 +18,8 @@ In your home directory, open .bashrc file and add (where PATH_TO_GEANT4_INSTALL 
 
 `source PATH_TO_GEANT4_INSTALL/bin/geant4.sh`
 
-`export PATH_TO_GEANT4_INSTALL/lib/Geant4-10.4.0/`
+`export G4DIR=PATH_TO_GEANT4_INSTALL/lib/Geant4-10.4.0/`
 
 In my case, PATH_TO_GEANT4-install is: /usr/local/geant4/geant4.10.04-install/
+I use $G4DIR as a shortcut for the absolute path of Geant4. Both commands need to be consistent with the SAME version. 
 After you save and close .bashrc, open a new terminal and do the quick check above. 
