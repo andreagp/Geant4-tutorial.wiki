@@ -12,7 +12,8 @@ http://geant4.web.cern.ch/geant4/UserDocumentation/UsersGuides/InstallationGuide
 A quick check is to print the environment path in a terminal using:
 `echo $G4ENSDFSTATEDATA`, you should be able to see the relative path of that folder and with `ls $G4ENSDFSTATEDATA` you should be able to see a list of what's inside that folder, such as a README file, etc... **if the output is empty, the environment is not configured correctly.**
 
-I personally configure Geant4 in .bashrc file so I don't need to remember to configure it every time. Also I can easily switch between version easily:
+I personally configure Geant4 in .bashrc file so I don't need to remember to configure it every time. Also, I can easily switch between version easily:
+
 In your home directory, open .bashrc file and add (where PATH_TO_GEANT4_INSTALL is your absolute PATH for geant4-install of the version you want to use):
 
 `source PATH_TO_GEANT4_INSTALL/bin/geant4.sh`
