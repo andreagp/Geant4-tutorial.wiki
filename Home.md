@@ -2,9 +2,10 @@ Welcome to the Geant4-tutorial wiki using CMake, Git and Github!
 
 Before starting:
 * Install Geant4: http://geant4.web.cern.ch/geant4/UserDocumentation/UsersGuides/InstallationGuide/html/
-* Install git: https://gist.github.com/derhuerst/1b15ff4652a867391f03
 * Create an account in github: https://github.com
-
+* Install git: https://gist.github.com/derhuerst/1b15ff4652a867391f03
+* Set up your username and ssh key with: https://help.github.com/articles/setting-your-username-in-git/
+and https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
 Do not forget to setup up Geant4 environment: 
 
 http://geant4.web.cern.ch/geant4/UserDocumentation/UsersGuides/InstallationGuide/html/postinstall.html
