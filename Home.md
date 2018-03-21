@@ -1,4 +1,4 @@
-Welcome to the Geant4-tutorial wiki!
+Welcome to the Geant4-tutorial wiki using CMake, Git and Github!
 
 Before starting:
 * Install Geant4: http://geant4.web.cern.ch/geant4/UserDocumentation/UsersGuides/InstallationGuide/html/
