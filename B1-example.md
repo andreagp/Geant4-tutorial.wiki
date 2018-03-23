@@ -26,3 +26,6 @@ Run example"
 
 `./exampleB1`
 
+You should see a Qt4 window with the geometry of the simulation. In the Qt4 windows, type:
+
+`/run/beamOn 200`
