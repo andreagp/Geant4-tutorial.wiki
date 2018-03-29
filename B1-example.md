@@ -83,9 +83,9 @@ Then add x,y,z variables and the G4Box solid:
 
 Now go to the build terminal and compile and run
 
-`make`
+`make
 
-`./exampleB1`
+./exampleB1`
 
 You should be able to see shape1 as a box instead of a cone 
 
