@@ -93,7 +93,7 @@ To change the geometry to  a cylinder, add at the top of the file
 ` #include <G4Tubs.hh> `
 
 Then (like the G4Box) after commenting the conical shape section, add the variables for the cylinder and the solid:
-
+`G4double R1 = 0. * cm;`
  `G4double R1 = 0. *cm;`
  `G4double R2 = 2. *cm;`
  `G4double hz = 10. *cm;`
