@@ -54,11 +54,11 @@ First comment the conical shape section since you don't need it anymore:
   
   `G4Cons* solidShape1 =`    
 
-    new G4Cons("Shape1", 
+    `new G4Cons("Shape1",` 
 
-    shape1_rmina, shape1_rmaxa, shape1_rminb, shape1_rmaxb, shape1_hz,
+`    shape1_rmina, shape1_rmaxa, shape1_rminb, shape1_rmaxb, shape1_hz,`
 
-    shape1_phimin, shape1_phimax);
+`    shape1_phimin, shape1_phimax);`
 
   `*/`
 
