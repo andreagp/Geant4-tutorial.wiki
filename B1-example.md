@@ -72,8 +72,8 @@ Then add x,y,z variables and the G4Box solid:
 
   `G4double shape1_z = 2.*cm;`
   
-  `G4Box* solidShape1 =    
+  `G4Box* solidShape1 =`    
 
-    new G4Box("Shape1",                    //its name
+    `new G4Box("Shape1",                    //its name`
 
-	      0.5*shape1_x, 0.5*shape1_y, 0.5*shape1_z); //its size`
+	      `0.5*shape1_x, 0.5*shape1_y, 0.5*shape1_z); //its size`
