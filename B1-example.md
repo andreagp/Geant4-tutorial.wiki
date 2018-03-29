@@ -39,27 +39,41 @@ We are going to change "shape1" to a box.
 
 First comment the conical shape section since you don't need it anymore:
 
-`  // Conical section shape       `
+`  // Conical section shape
+       `
   `/*`
+
   `G4double shape1_rmina =  0.*cm, shape1_rmaxa = 2.*cm;`
+
   `G4double shape1_rminb =  0.*cm, shape1_rmaxb = 4.*cm;`
+
   `G4double shape1_hz = 3.*cm;`
+
   `G4double shape1_phimin = 0.*deg, shape1_phimax = 360.*deg;`
   
   
   `G4Cons* solidShape1 =    `
+
     `new G4Cons("Shape1", `
+
     `shape1_rmina, shape1_rmaxa, shape1_rminb, shape1_rmaxb, shape1_hz,`
+
     `shape1_phimin, shape1_phimax);`
+
   `*/`
 
 Then add x,y,z variables and the G4Box solid:
 
 `  //changed shape1 to a G4Box`
+
   `G4double shape1_x = 4.*cm;`
+
   `G4double shape1_y = 6.*cm;`
+
   `G4double shape1_z = 2.*cm;`
   
   `G4Box* solidShape1 =    `
+
     `new G4Box("Shape1",                    //its name`
+
 	      `0.5*shape1_x, 0.5*shape1_y, 0.5*shape1_z); //its size`
