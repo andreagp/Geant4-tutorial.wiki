@@ -52,13 +52,13 @@ First comment the conical shape section since you don't need it anymore:
   `G4double shape1_phimin = 0.*deg, shape1_phimax = 360.*deg;`
   
   
-  `G4Cons* solidShape1 =    `
+  `G4Cons* solidShape1 =    
 
-    `new G4Cons("Shape1", `
+    new G4Cons("Shape1", 
 
-    `shape1_rmina, shape1_rmaxa, shape1_rminb, shape1_rmaxb, shape1_hz,`
+    shape1_rmina, shape1_rmaxa, shape1_rminb, shape1_rmaxb, shape1_hz,
 
-    `shape1_phimin, shape1_phimax);`
+    shape1_phimin, shape1_phimax);`
 
   `*/`
 
@@ -74,6 +74,6 @@ Then add x,y,z variables and the G4Box solid:
   
   `G4Box* solidShape1 =    
 
-    `new G4Box("Shape1",                    //its name
+    new G4Box("Shape1",                    //its name
 
 	      0.5*shape1_x, 0.5*shape1_y, 0.5*shape1_z); //its size`
