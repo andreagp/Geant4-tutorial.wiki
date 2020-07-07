@@ -35,6 +35,10 @@ Change your .profile or .bashrc and add (use your own path):
 
 `export LIBRARY_PATH=/home/andreagutierre/local/lib64`
 
+`export CC=/home/andreagutierre/local/bin/gcc`
+
+`export CXX=/home/andreagutierre/local/bin/g++`
+
 
 Then check:
 `which gcc`
