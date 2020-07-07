@@ -10,10 +10,15 @@ I was installing Geant4 10.06.p02 (I had previously version 10.04) and had an er
 I had version gcc 9.2 but needed to change to 9.3 without root privileges. For that, you just need to install it in your account and change the library paths. Here is an example done at my /home/andreagutierre:
 
 `mkdir local`
+
 `cd local`
+
 `wget https://ftp.gnu.org/gnu/gcc/gcc-9.3.0/gcc-9.3.0.tar.gz`
+
 `tar zxvf gcc-9.3.0.tar.gz`
+
 `mkdir gcc-9.3.0-build`
+
 `cd gcc-9.3.0-build/`
 `./../gcc-9.3.0/configure --disable-multilib --prefix=/home/andreagutierre/local --enable-languages='c c++'`
 `make`
