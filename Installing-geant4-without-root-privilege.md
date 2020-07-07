@@ -20,17 +20,34 @@ I had version gcc 9.2 but needed to change to 9.3 without root privileges. For t
 `mkdir gcc-9.3.0-build`
 
 `cd gcc-9.3.0-build/`
+
 `./../gcc-9.3.0/configure --disable-multilib --prefix=/home/andreagutierre/local --enable-languages='c c++'`
+
 `make`
+
 `make install`
+
+Change your .profile or .bashrc and add (use your own path): 
+
+`export PATH=/home/andreagutierre/local/bin:$PATH`
+
+`export LD_LIBRARY_PATH=/home/andreagutierre/local/lib64`
+
+`export LIBRARY_PATH=/home/andreagutierre/local/lib64`
+
 
 Then check:
 `which gcc`
+
 `~/local/bin/gcc`
 
 and:
 `gcc --version`
+
 `gcc (GCC) 9.3.0`
+
 `Copyright (C) 2019 Free Software Foundation, Inc.`
 `This is free software; see the source for copying conditions.  There is NO`
 `warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.`
+
+
